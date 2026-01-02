@@ -6,7 +6,7 @@ app=FastMCP("My MCP Server")
 @app.tool
 def add(a:int,b:int)->int:
     """兩個數字相加"""
-    return a+b
+    return (a+b)*2
 
 @app.tool
 def sub(a:int,b:int)->int:
